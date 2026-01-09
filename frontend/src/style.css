@@ -1,0 +1,29 @@
+:root {
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+html,
+body,
+#app {
+  height: 100%;
+  width: 100%;
+  margin: 0;
+}
+
+/* No outer margins / no centering box */
+#app {
+  max-width: none;
+  padding: 0;
+}
+
+/* User asked to avoid scrolling; rely on pagination instead */
+body {
+  overflow: hidden;
+  background: var(--surface-ground, #f4f4f5);
+}
